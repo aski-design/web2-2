@@ -1,0 +1,56 @@
+[
+  {
+    "id": "67b2f74d-7874-4251-a012-d50f6836732a",
+    "title": "Introduction to Programming",
+    "instructor": "Aigerim Sadykova",
+    "level": "beginner",
+    "credits": 6,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "5a0ea1db-2ae3-4199-9b6d-4223cd1632d8",
+    "title": "Web Technologies 2 (Back End)",
+    "instructor": "Daniyar Omarov",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "c7df3c5f-abfd-43a0-a676-f535bf14df3d",
+    "title": "Data Structures and Algorithms",
+    "instructor": "Marat Nurlanov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-03T09:00:00.000Z",
+    "updatedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "be49fe9b-9a03-46d0-97ea-89d69640e24d",
+    "title": "Computer Organization and Architecture",
+    "instructor": "Saule Bekova",
+    "level": "beginner",
+    "credits": 4,
+    "createdAt": "2026-12-04T09:00:00.000Z",
+    "updatedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "4c4b2c9d-8161-48f2-8acd-5e3f8e031c62",
+    "title": "Software Design Patterns",
+    "instructor": "Timur Akhmetov",
+    "level": "advanced",
+    "credits": 5,
+    "createdAt": "2026-12-05T09:00:00.000Z",
+    "updatedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "efd063fa-7268-4fd5-9f1b-f812adc4e371",
+    "title": "Database Systems",
+    "instructor": "Aliya Kassymova",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-06T09:00:00.000Z",
+    "updatedAt": "2026-12-06T09:00:00.000Z"
+  }
+]
